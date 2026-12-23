@@ -12,12 +12,15 @@
   </a>
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=hamoo-web&theme=github-dark&mode=dark" alt="hamoo-web's GitHub Stats" />
+  <a href="https://github.com/hamoo-web">
+    <img src="https://www.gitskins.com/api/section/stats?username=hamoo-web&theme=github-dark&mode=dark" alt="hamoo-web's GitHub Stats" />
+  </a>
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hamoo-web&theme=github-dark&mode=dark" alt="hamoo-web's Activity Graph" />
+  <a href="https://github.com/hamoo-web">
+    <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hamoo-web&theme=github-dark&mode=dark" alt="hamoo-web's Activity Graph" />
+  </a>
 </p>
-
 ## 🚀 Live Demos & Projects
 - **[Portfolio & Demos](https://hamoo-web.github.io)** — Personal developer showcase & UI experiments
 - **Interactive Menus** — [Saltino](https://hamoo-web.github.io/Saltino-menu/) · [Oxix](https://hamoo-web.github.io/Oxix-menu/) · [Snack Fuel](https://hamoo-web.github.io/snackfuel.html/) · [Happy's](https://hamoo-web.github.io/happy.html/) · [Mian Jee Pizza](https://hamoo-web.github.io/mianjeepizza.html/) · [Guddu Urban Lounge](https://hamoo-web.github.io/guddu.html/)
