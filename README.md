@@ -7,7 +7,9 @@
 
 ## 📊 GitHub Stats & Activity
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hamoo-web&theme=nightowl&hide_border=true&cache_seconds=86400" alt="hamoo-web's GitHub Streak" />
+  <a href="https://github.com/hamoo-web">
+    <img src="https://streak-stats.demolab.com/?user=hamoo-web&theme=nightowl&hide_border=true&cache_seconds=86400" alt="hamoo-web's GitHub Streak" />
+  </a>
 </p>
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=hamoo-web&theme=github-dark&mode=dark" alt="hamoo-web's GitHub Stats" />
